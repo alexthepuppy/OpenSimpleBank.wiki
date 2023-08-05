@@ -6,7 +6,7 @@ I want a single node, working all on it's lonesome, to do the most basic of bank
 - Users should be able to create, delete, view, and manage their wallets.
 - An authorised user should be able to transfer funds from their wallet to somebody else's (or their own)
 
-### Stage 2 - Cobblestone
+### Stage 2 - Wood
 At this point, I want to start adding more advanced functionality into the system, and developing OAuth2 and REST API. The framework for the distrobuted system should start to be laid down, even if it can't yet connect to other nodes offically.
 - It should be possible for, at least the node admin, creation of *Fiscal Authorities* - these entities are who own a currency, and should have an RSA key for the CA functionality, so that banks may be given children certificates to validate transactions
 - It should be possible for, at least the node admin, creation of *Banks*. Any *Fiscal Authority* can act as a bank, but to opposite is __not__ true. A *Bank* is the manager of wallets for users. A *Bank* can work with several *Fiscal Authorities*, not just one.
